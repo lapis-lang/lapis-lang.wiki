@@ -11,3 +11,10 @@ There is an interesting correspondence with Python/JavaScript generators:
 See also [Yield Prolog](https://web.archive.org/web/20241124000619/https://yieldprolog.sourceforge.net/tutorial1.html)
 
 Can an embedded Datalog be unified with Algebraic Data Types instead of having a [mapping construct](https://doc.flix.dev/fixpoints.html?highlight=datal#injecting-facts-into-datalog)?
+
+If Subtyping is a feature, then what are the practical implications here?
+
+## Application Layer
+
+- Command/Query Separation
+- Interactors

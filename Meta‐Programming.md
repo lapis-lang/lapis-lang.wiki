@@ -1,0 +1,1 @@
+* https://www.quora.com/Why-isnt-meta-programming-more-common-in-software-development/answer/Alan-Kay-11

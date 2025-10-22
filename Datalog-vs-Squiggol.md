@@ -1,0 +1,1 @@
+Can these ideas be unified into a common paradigm?

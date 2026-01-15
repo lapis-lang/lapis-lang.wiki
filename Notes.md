@@ -1,0 +1,1 @@
+- [[The Rust I Wanted Had No Future](https://graydon2.dreamwidth.org/307291.html)](https://graydon2.dreamwidth.org/307291.html)
